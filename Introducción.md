@@ -1,0 +1,5 @@
+Python es un lenguaje de programación de propósito general muy fácil de aprender, con una sintaxis característica que hace que los programas escritos en él sean muy legibles, ampliamente utilizado por empresas como Google o la NASA y, además, libre. Fue creado en 1991 por Guido van Rossum, un programador holandés.
+
+En este proyecto se hace uso de este gran len guaje de programación de forma científica, ya que se desean hacer resolución de problemas matemáticos generado gráficas en un ambiente visual de este lenguaje con algunas de sus herramientas con la que puede ser complementado
+
+mas que nada se pensó la idea de hacer un programa con entorno gráfico en el que se pueda resolver un problema mediante una ecuación con coeficientes desconocidos, en la que en base a los conocimientos adquiridos en el curso se puede llevar a cabo.
