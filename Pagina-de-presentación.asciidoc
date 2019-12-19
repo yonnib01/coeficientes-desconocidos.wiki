@@ -1,0 +1,28 @@
+### UNIVERSIDAD TECNOLÓGICA DE PANAMÁ
+### FACULTAD DE INGENIERÍA DE SISTEMAS COMPUTACIONALES
+### DEPARTAMENTO DE COMPUTACIÓN Y SIMULACIÓN DE SISTEMAS
+### TOPICOS ESPECIALES VIRTUAL (II SEMESTRE)
+
+
+
+----
+Integrantes: 
+Vidal Ramos
+Pailiber Smith
+Jonathan Bultrón
+----
+
+----
+Tema: Coeficientes desconocidos
+----
+
+----
+Descripción:
+El objetivo es mejorar las ventas a partir de los coeficientes desconocidos a, b, c  y d.
+----
+
+
+
+
+
+
