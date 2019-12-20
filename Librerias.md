@@ -25,7 +25,7 @@ PyQt es construido usando SIP (una herramienta para la generación de módulos d
 
 
 ***
-### NumPy 
+### [Numpy](https://numpy.org/)
 
 NumPy es el paquete fundamental para la computación científica con Python. Contiene entre otras cosas:
 
