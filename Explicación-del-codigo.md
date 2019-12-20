@@ -30,6 +30,6 @@ También un apartado en el que se declaran los objetos con los label que contien
 
 ## MsgBox
 
-Un segmento explica un mensaje emergente que es el que muestra las instrucciones del programa. esto generado mas que nada por las funciones [QMessageBox()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox), setWindowTitle y msg.setText
+Un segmento explica un mensaje emergente que es el que muestra las instrucciones del programa. esto generado mas que nada por las funciones [QMessageBox()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox), [setWindowTitle()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox#setwindowtitle-)y [setText()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox#settext-)
 
 > ![](https://fotos.subefotos.com/d7314215cd68639d6c9735faaae0ffe3o.png)
