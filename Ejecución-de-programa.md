@@ -13,7 +13,7 @@ con algunos botones para generar gráficas y también los apartados de los campo
 El programa tiene instrucciones detalladas mediante un botón que al presionarlo se las facilita al usuario.
 la cual estas instrucciones guían al usuario a saber para que sirve cada función o valor tecleado
 
-![](https://fotos.subefotos.com/8cbc089e0a89811fcb22bfea9059dc2fo.jpg)
+> ![](https://fotos.subefotos.com/8cbc089e0a89811fcb22bfea9059dc2fo.jpg)
 
 
 ***
@@ -29,7 +29,7 @@ El programa explica la situación real del problema y le muestra 4 campos al usu
 
 Al final en un pequeño apartado el programa muestra los coeficientes mejorados para que el usuario pueda visualizarlos
 
-![](https://fotos.subefotos.com/65c70d45ac6f9fd45fa4056d96ced76ao.jpg) 
+> ![](https://fotos.subefotos.com/65c70d45ac6f9fd45fa4056d96ced76ao.jpg) 
 
 junto con algunas gráficas para visualizar el cambio o aumento de las ventas como tal
 
