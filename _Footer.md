@@ -4,7 +4,7 @@
 
 ### * [Librerias Usadas](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Librerias)
 
-### * [Instalar PyQT5](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Librerias)
+### * [Instalar PyQT5](https://github.com/yonnib01/coeficientes-desconocidos/wiki/PytQ5)
 
 ### * [usar el QT-Designer](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Qt-Designer)
 
