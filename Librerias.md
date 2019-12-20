@@ -12,7 +12,7 @@ Antes de implementar una rutina, hay que comprobar si no está implementado en S
 ***
 ### matplotlib
 
-Gráficos de áreas, histogramas, visualizaciones de líneas, barras, diagramas de dispersión. matplotlib es una de las librerías en Python más utilizadas en ciencia de datos. Gran parte de su éxito es la facilidad que da a los desarrolladores a la hora de diseñar visualizaciones con datos a partir de muy pocas líneas de código y que luego esos gráficos se puedan incluir en cualquier proyecto web.
+[matplotlib](https://matplotlib.org/) Gráficos de áreas, histogramas, visualizaciones de líneas, barras, diagramas de dispersión. matplotlib es una de las librerías en Python más utilizadas en ciencia de datos. Gran parte de su éxito es la facilidad que da a los desarrolladores a la hora de diseñar visualizaciones con datos a partir de muy pocas líneas de código y que luego esos gráficos se puedan incluir en cualquier proyecto web.
 
 Con matplotlib también se pueden hacer visualizaciones con mapas (en ese caso es necesario utilizar también Basemap) y en tres dimensiones (mplot3D, un kit de herramientas que añade funcionalidades de diseño en 3D a matplotlib, con la posibilidad de rotar la figura e incluso hacer zoom en la propia visualización). 
 
