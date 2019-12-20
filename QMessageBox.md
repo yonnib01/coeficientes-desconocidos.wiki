@@ -34,3 +34,6 @@ Establece el botón como predeterminado. Emite la señal pulsada si se presiona 
 	
 ## setEscapeButton ()
 Establece el botón para que se trate como cliqueado si se presiona la tecla de escape
+
+## setWindowTitle ()
+Establecemos el título de la ventana con setWindowTitle(). El título se muestra en la barra de título.
