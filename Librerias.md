@@ -19,7 +19,7 @@ Con matplotlib también se pueden hacer visualizaciones con mapas (en ese caso e
 ***
 ### PYQT5
 
-PyQt es un conjunto de enlaces Python para el conjunto de herramientas Qt y está disponible para todas las plataformas soportadas por Qt, incluyendo Windows, Linux, UNIX, Mac OS / X y sistemas embebidos, tales como el Sharp Zaurus y el iPAQ de Compaq. Se han probado en las versiones de Qt 1.43 a 3.3.4, Qt no-comerciales, Qtopia 1.5.0 y las versiones de Python 1.5 a la versión 2.4.1. Qt / Embedded v3 no se admite. V4 Qt todavía no es posible.
+[PyQT](https://github.com/yonnib01/coeficientes-desconocidos/wiki/PytQ5) es un conjunto de enlaces Python para el conjunto de herramientas Qt y está disponible para todas las plataformas soportadas por Qt, incluyendo Windows, Linux, UNIX, Mac OS / X y sistemas embebidos, tales como el Sharp Zaurus y el iPAQ de Compaq. Se han probado en las versiones de Qt 1.43 a 3.3.4, Qt no-comerciales, Qtopia 1.5.0 y las versiones de Python 1.5 a la versión 2.4.1. Qt / Embedded v3 no se admite. V4 Qt todavía no es posible.
 
 PyQt es construido usando SIP (una herramienta para la generación de módulos de Python extensión de C ++ bibliotecas de clases). SIP v4.2 o posterior debe estar instalado con el fin de crear y ejecutar esta versión de PyQt.
 
