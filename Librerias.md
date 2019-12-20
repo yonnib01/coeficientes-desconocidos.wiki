@@ -3,7 +3,7 @@ En este proyecto se utilizaron algunas librerias para poder hacer resolver este 
 ***
 ### Scipy
 
-El paquete scipy contiene varias cajas de herramientas dedicadas a problemas comunes problemas en computación científica. Sus diferentes módulos corresponden a diferentes aplicaciones, tales como interpolación, integración, optimización, procesamiento de imágenes, estadística, funciones especiales, etc.
+El paquete [Scipy](https://www.scipy.org/) contiene varias cajas de herramientas dedicadas a problemas comunes problemas en computación científica. Sus diferentes módulos corresponden a diferentes aplicaciones, tales como interpolación, integración, optimización, procesamiento de imágenes, estadística, funciones especiales, etc.
 
 scipy se puede comparar con otras bibliotecas estándar de computación científica, como GSL (GNU Scientific Library para C y C++), o cajas de herramientas de Matlab. scipy es el paquete núcleo para rutinas científicas en Python; operando de manera eficiente los arreglos numpy, por tanto numpy y scipy trabajan mano a mano.
 
@@ -25,7 +25,7 @@ PyQt es construido usando SIP (una herramienta para la generación de módulos d
 
 
 ***
-### Numpu
+### Numpy
 
 [Numpy](https://numpy.org/) es el paquete fundamental para la computación científica con Python. Contiene entre otras cosas:
 
