@@ -36,3 +36,5 @@ junto con algunas gráficas para visualizar el cambio o aumento de las ventas co
 ![](https://fotos.subefotos.com/427ad8fa58b02765d5fa0ebac745cfeco.jpg)
 
 ![](https://fotos.subefotos.com/409dd902dd5f4915b8f6a7de052fc917o.jpg)
+
+En esta imagen se ve reflejada la varianza y sale graficada por medio de puntos y una linea, en la que los puntos de color rojo indican los valores experimentales sacados del problema, y la linea azul refleja el ajuste de estos valores para mejorar las ventas. 
