@@ -12,7 +12,8 @@
 
 ### [Explicación del codigo](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Explicaci%C3%B3n-del-codigo)
 
-> [QMessageBox ()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox)
+> [QMessageBox ()](https://github.com/yonnib01/coeficientes-desconocidos/wiki/QMessageBox)  
+> [matplotlib.pyplotes](https://github.com/yonnib01/coeficientes-desconocidos/wiki/matplotlib.pyplotes)
 
 ### [Ejecucion del programa](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Ejecuci%C3%B3n-de-programa)
 
