@@ -1,0 +1,15 @@
+### * [Colaboradores](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Colaboradores)
+
+### * [Introducción](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Introducci%C3%B3n)
+
+### * [Librerias Usadas](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Librerias)
+
+### * [Instalar PyQT5](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Librerias)
+
+### * [usar el QT-Designer](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Qt-Designer)
+
+### * [Covertir archivos Ui a Py](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Convertir-.ui-a-.py)
+
+### * [Ejecucion del programa](https://github.com/yonnib01/coeficientes-desconocidos/wiki/Ejecuci%C3%B3n-de-programa)
+
+
