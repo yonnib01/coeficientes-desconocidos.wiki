@@ -27,7 +27,7 @@ PyQt es construido usando SIP (una herramienta para la generación de módulos d
 ***
 ### Numpu
 
-[Numpy](www.numpy.org/) es el paquete fundamental para la computación científica con Python. Contiene entre otras cosas:
+[Numpy](https//numpy.org/) es el paquete fundamental para la computación científica con Python. Contiene entre otras cosas:
 
 * un poderoso objeto de matriz N-dimensional
 * funciones sofisticadas (de transmisión)
